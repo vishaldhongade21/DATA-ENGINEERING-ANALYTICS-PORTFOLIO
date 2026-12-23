@@ -1,54 +1,91 @@
-# Project 05 — Azure Data Factory
+# Project 05 — Azure Data Factory & Azure Data Engineering
 
 ## Overview
+This project documents Azure Data Factory concepts, pipeline orchestration, data integration, database connectivity and ETL/ELT workflows studied as part of Azure Data Engineering learning.
 
-An end-to-end cloud data integration project demonstrating Azure Data Factory pipeline orchestration using synthetic airline operational datasets.
+The practical portfolio implementation will use synthetic airline operations data.
 
-## Technical Skills
+## 1. Azure Data Factory — Pipeline Development
+- ADF pipeline creation
+- Copy Activity
+- Wildcard file paths
+- Copy behaviour
+- ForEach Activity
+- Lookup Activity
+- Script Activity
+- Stored Procedure Activity
+- Web Activity
+- Data Flows
+- ADF failure handling and append activities
+- Email notifications
+- ADF triggers
+- Connecting ADF to repositories (Git integration)
 
-- Azure Data Factory (ADF)
-- ETL Pipeline Development
-- Pipeline Orchestration
-- Data Integration
-- Linked Services
-- Datasets
-- Copy Data Activity
-- Pipeline Monitoring
-- Error Handling
+## 2. Database and Data Connectivity
+- ADF database connections
+- Connecting to on-premises SQL Server
+- Integration Runtime concepts
+- Database ingestion and data movement
+- Pipeline execution and monitoring
 
-## Project Objectives
+## 3. Azure Databricks and DBFS
+- Azure Databricks fundamentals
+- DBFS commands
+- DBFS programs
+- Databricks notebooks and widgets
+- Databricks integration with Azure
 
-- Design an automated data ingestion pipeline.
-- Configure source and destination connections.
-- Implement data movement workflows.
-- Orchestrate data processing activities.
-- Configure pipeline dependencies.
-- Monitor pipeline execution.
-- Implement basic failure handling.
+## 4. Hadoop and Hive
+- Hadoop architecture
+- Hadoop daemons
+- MapReduce
+- Hive fundamentals
+- Hive tables
+- Hive partitions
 
-## Planned Pipeline Architecture
+## 5. Apache Spark and PySpark
+- Spark architecture
+- Creating Spark DataFrames
+- DataFrame API
+- CSV file processing
+- JSON file processing
+- Parquet file processing
+- Spark transformations and operations
+- User Defined Functions (UDFs)
 
-Synthetic Airline Data → Azure Data Factory → Data Ingestion → Data Transformation → Data Warehouse → Power BI
+## 6. Delta Lake
+- Delta Lake fundamentals
+- Delta tables
+- Delta table versioning and time travel
+- Delta Lake optimization techniques
+- Slowly Changing Dimensions (SCD)
+- SCD Type 1
+- SCD Type 2
 
-## Business Use Cases
+## 7. Practical Portfolio Implementation
+Planned implementation using fictional airline operations data:
 
-- Airline operational data integration
-- Automated data ingestion
-- Scheduled data processing
-- Centralised analytical reporting
+- Build an ADF pipeline design for airline data ingestion.
+- Demonstrate copy and lookup activities.
+- Process CSV and Parquet data.
+- Implement PySpark transformations.
+- Create Delta tables.
+- Demonstrate SCD Type 1 and Type 2.
+- Document pipeline monitoring and failure handling.
 
-## Dataset
+## Technology Stack
+- Azure Data Factory
+- Azure Databricks
+- Apache Spark
+- PySpark
+- Hadoop
+- Hive
+- Delta Lake
+- SQL
+- Python
 
-Synthetic airline operational data. No confidential employer or customer information is used.
+## Learning Status
+Topics studied. Practical implementations and execution evidence will be added progressively.
 
-## Deliverables
-
-- ADF pipeline definitions
-- Pipeline architecture diagram
-- Dataset and linked service documentation
-- Pipeline execution evidence
-- Monitoring documentation
-
-## Project Status
-
-In development.
+## Data Privacy
+Independent learning and portfolio project using synthetic data. No confidential employer or customer information is included.
